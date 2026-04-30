@@ -1,0 +1,7 @@
+/* Dashboard styling is now handled inside dashboard.jsp directly.
+   This file is kept to avoid any missing file errors. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
